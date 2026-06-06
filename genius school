@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <h1>contact us</h1>
+    </head>
+    <body>
+        +256700000000       DIRECTOR<br>
+        +256711111111       HEAD TEACHER<br>
+
+
+        <a href="welcome.html">HOME</a>
+    </body>
+</html>
+<!DOCTYPE html>
+<html> 
+    <title></title>
+    <h1><head>OUR GALARY</head></h1>
+
+    <body>
+        <h4><p>WELCOME</p></h4>
+        <a href="welcome.html">HOME</a>
+    </body>
+</html>
+<!DOCTYPE html>
+<html>
+    <title></title>
+    <head></head>
+   <h1>GENUINE SECONDARY SCHOOL</h1>
+    <body>
+         <h4>"the brave choose to teach"</h4><br>
+                 <img src="banner.jpg" alt="SCHOOL BANNER">
+
+                    
+
+
+                     
+
+
+
+                
+
+                    <h6>WELCOMING REMARKS</h6><br>
+            our lovely parents and gurdians<br>
+             we welcome you all at GENUINE SECONDARY SCHOOL<br>
+             we are the top leading school in eastern,<br>
+             we transform tuidents into responsible citizens<br>
+
+                     <a href="ABOUT US.html">ABOUT US</a>
+
+
+                     <a href="GALARY.html">GALARY</a>
+
+                     <a href="CONTACT US.html">CONTACT US</a>
+
+
+    </body>
+</html>
+<!DOCTYPE html>
+<html>
+    <head>
+        <h1>about us</h1>
+    </head>
+    <body>
+        <p>we are a recognized and registered school by MoSE</p>
+        We are a boarding school a mixed of both girls and boys<br>
+        We are have both O- and A-level<br>
+        We teach both arts and sciences at both levels<br>
+        our school is located along ricy betty road, 3km from the center<br>
+        <a href="welcome.html">HOME</a>
+    </body>
+</html>
